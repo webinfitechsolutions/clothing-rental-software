@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #18243A;
+  --color-navy-light: #223250;
+  --color-navy-dark: #101929;
+  --color-gold: #C6A16B;
+  --color-gold-light: #DFC59A;
+  --color-gold-dark: #A6824E;
+  --color-beige: #F7F4EE;
+  --color-beige-dark: #ECE6DA;
+  --color-cream: #FBF9F5;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F7F4EE;
+    color: #18243A;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Smooth luxury scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D5CCB9;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C6A16B;
+}
+
+/* Custom subtle gold shimmer card border */
+.gold-divider {
+  background: linear-gradient(90deg, transparent, #C6A16B 50%, transparent);
+  height: 1px;
+}
+
+/* Print Styles for QR Hang Tags & Booking Receipts */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 16px !important;
+    padding: 0 !important;
+  }
+
+  .hang-tag-card {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    box-shadow: none !important;
+    border: 1px solid #C6A16B !important;
+  }
+
+  .receipt-sheet {
+    box-shadow: none !important;
+    border: 1px solid #E5DFD3 !important;
+    max-width: 100% !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
+
+/* html5-qrcode cleaner styling */
+#qr-reader {
+  border: none !important;
+  border-radius: 16px;
+  overflow: hidden;
+}
+#qr-reader video {
+  border-radius: 16px;
+  object-fit: cover;
+}
+#qr-reader__scan_region {
+  background: #101929;
+}
+#qr-reader__dashboard_section_csr button {
+  background: #18243A !important;
+  color: #ffffff !important;
+  border: 1px solid #C6A16B !important;
+  border-radius: 10px !important;
+  padding: 8px 16px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  cursor: pointer;
+}
+#qr-reader__dashboard_section_swaplink {
+  color: #C6A16B !important;
+  text-decoration: none !important;
+  font-size: 13px !important;
+}
