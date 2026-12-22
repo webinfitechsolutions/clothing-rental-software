@@ -118,3 +118,10 @@
   text-decoration: none !important;
   font-size: 13px !important;
 }
+
+/* Sonner toast close button — force to top-right corner */
+[data-sonner-toast] [data-close-button] {
+  left: auto !important;
+  right: -6px !important;
+  top: -6px !important;
+}

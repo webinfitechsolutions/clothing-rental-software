@@ -71,6 +71,7 @@ export function App() {
       <Toaster
         position="top-right"
         richColors
+        closeButton
         toastOptions={{
           style: {
             borderRadius: '14px',
