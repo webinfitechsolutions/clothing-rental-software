@@ -82,7 +82,7 @@ export interface QRTokenHistoryEntry {
 }
 
 export interface Garment {
-  id: string; // e.g., GJ5-BRL-001
+  id: string; // e.g., CRS-BRL-001
   name: string;
   category: GarmentCategory;
   subcategory: string;

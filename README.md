@@ -1,6 +1,6 @@
-# GJ 5 Fashion – Clothing Rental Management System
+# Clothing Rental Software
 
-Modern, responsive clothing rental showroom management prototype built for **GJ 5 Fashion** (Nikol, Ahmedabad, Gujarat, India).
+Modern, responsive clothing rental showroom management prototype — configurable for any rental business via Settings (business name, location, branding).
 
 ## Features
 - **Dashboard:** KPI cards, monthly rental revenue & inventory mix charts, recent bookings, return reminders, and live activity feed.

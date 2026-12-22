@@ -89,15 +89,15 @@ export const QRScannerPage: React.FC = () => {
               Demo Security Test
             </p>
             <p className="text-xs text-[#5A5A60]">
-              Try scanning a revoked old token from <strong className="font-mono">GJ5-GWN-001</strong> to see how lost/damaged tags are rejected automatically:
+              Try scanning a revoked old token from <strong className="font-mono">CRS-GWN-001</strong> to see how lost/damaged tags are rejected automatically:
             </p>
             <Button
               variant="outline"
               size="sm"
               className="mt-2.5"
               onClick={() => {
-                const g = garments.find((x) => x.id === 'GJ5-GWN-001');
-                if (g) setScanResult({ garment: g, status: 'revoked', token: 'GJ5QR-GD01-OLD1-000X' });
+                const g = garments.find((x) => x.id === 'CRS-GWN-001');
+                if (g) setScanResult({ garment: g, status: 'revoked', token: 'CRSQR-GD01-OLD1-000X' });
               }}
             >
               <ShieldAlert className="h-3.5 w-3.5 text-amber-600" /> Simulate Revoked Tag Scan

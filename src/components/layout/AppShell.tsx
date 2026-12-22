@@ -275,7 +275,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
                 onChange={(e) => setGlobalQuery(e.target.value)}
                 onFocus={() => setSearchFocused(true)}
                 onBlur={() => setTimeout(() => setSearchFocused(false), 180)}
-                placeholder="Search garments, IDs (GJ5-BRL-001) or categories..."
+                placeholder="Search garments, IDs (CRS-BRL-001) or categories..."
                 className="w-full h-9.5 rounded-xl border border-[#E5DEC9] bg-[#FBF9F5] pl-10 pr-4 text-sm text-[#18243A] placeholder:text-[#8E8A80] focus:outline-none focus:bg-white focus:border-[#C6A16B] transition-colors"
               />
               {searchFocused && quickResults.length > 0 && (

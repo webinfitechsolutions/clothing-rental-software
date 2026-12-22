@@ -402,7 +402,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     const parsedId = urlMatch ? decodeURIComponent(urlMatch[1]).toUpperCase() : undefined;
     const parsedToken = urlMatch?.[2]
       ? decodeURIComponent(urlMatch[2]).toUpperCase()
-      : /^GJ5QR-/i.test(cleaned)
+      : /^CRSQR-/i.test(cleaned)
       ? cleaned.toUpperCase()
       : undefined;
 

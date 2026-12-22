@@ -261,7 +261,7 @@ export const GarmentDetailPage: React.FC = () => {
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-wider text-[#8E8A80]">Designer / Brand</p>
-                <p className="font-semibold text-[#18243A]">{garment.brand || 'GJ 5 Atelier'}</p>
+                <p className="font-semibold text-[#18243A]">{garment.brand || 'Clothing Rental Software'}</p>
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-wider text-[#8E8A80] flex items-center gap-1">

@@ -51,7 +51,7 @@ export const QRScannerWidget: React.FC<QRScannerWidgetProps> = ({
       setFeedback({
         type: 'error',
         title: 'Tag Not Recognized',
-        message: `No garment matched "${raw.trim()}". Try entering the Garment ID (e.g. GJ5-BRL-001) or QR token.`,
+        message: `No garment matched "${raw.trim()}". Try entering the Garment ID (e.g. CRS-BRL-001) or QR token.`,
       });
       return;
     }
@@ -211,7 +211,7 @@ export const QRScannerWidget: React.FC<QRScannerWidgetProps> = ({
           <Input
             value={manualInput}
             onChange={(e) => setManualInput(e.target.value)}
-            placeholder="Enter Garment ID (GJ5-BRL-001) or QR Token..."
+            placeholder="Enter Garment ID (CRS-BRL-001) or QR Token..."
             className="pl-10"
           />
         </div>

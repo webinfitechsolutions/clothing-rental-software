@@ -77,7 +77,7 @@ const CATEGORY_PREFIX: Record<GarmentCategory, string> = {
 };
 
 export function generateGarmentId(category: GarmentCategory, existingIds: string[]): string {
-  const prefix = `GJ5-${CATEGORY_PREFIX[category]}`;
+  const prefix = `CRS-${CATEGORY_PREFIX[category]}`;
   let maxNum = 0;
   for (const id of existingIds) {
     if (id.startsWith(prefix + '-')) {
@@ -99,7 +99,7 @@ export function generateQRToken(): string {
     }
     return Array.from(arr, (b) => chars[b % chars.length]).join('');
   };
-  return `GJ5QR-${rand(4)}-${rand(4)}-${rand(4)}`;
+  return `CRSQR-${rand(4)}-${rand(4)}-${rand(4)}`;
 }
 
 export function buildGarmentQRUrl(garmentId: string, token: string): string {
@@ -112,7 +112,7 @@ export function buildGarmentQRUrl(garmentId: string, token: string): string {
 
 export function parseQRPayload(raw: string): { garmentId?: string; token?: string } {
   const trimmed = raw.trim();
-  // Check URL format: ...#/garments/GJ5-BRL-001?token=GJ5QR-...
+  // Check URL format: ...#/garments/CRS-BRL-001?token=CRSQR-...
   const urlMatch = trimmed.match(/#\/garments\/([^?&#]+)(?:\?token=([^&#]+))?/i);
   if (urlMatch) {
     return {
@@ -121,11 +121,11 @@ export function parseQRPayload(raw: string): { garmentId?: string; token?: strin
     };
   }
   // Check raw token format
-  if (/^GJ5QR-/i.test(trimmed)) {
+  if (/^CRSQR-/i.test(trimmed)) {
     return { token: trimmed.toUpperCase() };
   }
   // Check garment ID format
-  if (/^GJ5-[A-Z]+-\d+/i.test(trimmed)) {
+  if (/^CRS-[A-Z]+-\d+/i.test(trimmed)) {
     return { garmentId: trimmed.toUpperCase() };
   }
   return { garmentId: trimmed, token: trimmed };
